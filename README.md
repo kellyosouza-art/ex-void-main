@@ -1,4 +1,4 @@
-# ex-void-main
+# void-main
 void main() {
  String nome = "Kelly";
  int idade = 11;  
